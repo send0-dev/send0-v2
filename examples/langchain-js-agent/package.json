@@ -7,15 +7,15 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "@langchain/anthropic": "^1.5.12",
-    "@langchain/core": "^1.2.17",
+    "@langchain/anthropic": "^1.6.12",
+    "@langchain/core": "^1.5.7",
     "@send0/langchain": "workspace:*",
-    "langchain": "^1.5.15",
-    "zod": "^4.6.5"
+    "langchain": "^1.6.14",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
 }
